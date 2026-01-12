@@ -1,0 +1,11 @@
+print("Hola mundo")
+print('Suma de 500 y 55:', 500+55)
+print("500+55")
+print("Esto es una linea\nY esto es otra linea")
+print("Esto es una tercera linea:\n\t-> Esto es otra linea con tabulación")
+print("Barra Normal: /\nBarra Invertida: \\")
+print("Tu nombre es: " + input("Dime tu nombre: "))
+print("Tu apellido es: " + input("Dime tu apellido: "))
+print("Tu nombre y apellido: " + input("Dime tu nombre de nuevo: ") + " " + input("Dime tu apellido de nuevo: "))
+input("¿Qúe estás estudiando?")
+
